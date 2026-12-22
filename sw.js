@@ -1,6 +1,6 @@
 importScripts('./data.js');
 
-const VERSION = 'zvp-pose-guide-v1';
+const VERSION = 'zvp-pose-guide-v2';
 const CORE = [
   './',
   './index.html',

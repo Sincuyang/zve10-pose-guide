@@ -2,7 +2,9 @@
   'use strict';
 
   const POSES = Array.isArray(window.POSES) ? window.POSES : [];
-  const CAT_ORDER = ['特写', '双人', '半身', '坐姿', '全身', '自定义'];
+  const CAT_ORDER = Array.isArray(window.CATEGORIES)
+    ? window.CATEGORIES
+    : [...new Set(POSES.map((p) => p.c))];
   const FAV_KEY = 'zvp-pose-guide-favs-v1';
 
   const el = (id) => document.getElementById(id);
