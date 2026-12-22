@@ -1,0 +1,78 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <meta name="theme-color" content="#0b0d10">
+  <meta name="description" content="ZV-E10 手机姿势线稿：286 张人像姿势线稿，分类浏览、搜索、收藏、全屏查看。">
+  <meta name="apple-mobile-web-app-capable" content="yes">
+  <meta name="mobile-web-app-capable" content="yes">
+  <meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
+  <meta name="apple-mobile-web-app-title" content="姿势线稿">
+  <title>姿势线稿 · ZV-E10</title>
+  <link rel="manifest" href="manifest.webmanifest">
+  <link rel="icon" type="image/png" href="icons/icon-192.png">
+  <link rel="apple-touch-icon" href="icons/apple-touch-icon.png">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header class="top">
+    <div class="brand">
+      <div class="logo" aria-hidden="true">姿</div>
+      <div class="brandtext">
+        <h1>姿势线稿</h1>
+        <p class="sub">ZV-E10 手机版 · <span id="total">286</span> 张</p>
+      </div>
+    </div>
+    <button id="installBtn" class="ghost" hidden>安装到桌面</button>
+  </header>
+
+  <div class="searchwrap">
+    <span class="mag" aria-hidden="true">⌕</span>
+    <input id="q" type="search" placeholder="搜索姿势 / 编号，如 2000" autocomplete="off" enterkeyhint="search">
+  </div>
+
+  <nav id="chips" class="chips" aria-label="分类"></nav>
+
+  <div class="toolbar">
+    <span id="count" class="count"></span>
+    <button id="randomBtn" class="ghost small">随机一张</button>
+  </div>
+
+  <main id="grid" class="grid" aria-label="姿势线稿列表"></main>
+  <p id="empty" class="empty" hidden>没有找到匹配的姿势</p>
+
+  <footer class="foot">
+    <p>线稿来自 <a href="https://nolan2628.github.io/ZVP-Share/" target="_blank" rel="noopener">ZVP-Share</a>（CC0） · 非官方社区项目</p>
+  </footer>
+
+  <div id="viewer" class="viewer" hidden role="dialog" aria-modal="true" aria-label="姿势查看">
+    <div class="vbar">
+      <button id="back" class="iconbtn" aria-label="返回">‹</button>
+      <div class="vtitles">
+        <div id="vname" class="vname"></div>
+        <div id="vsub" class="vsub"></div>
+      </div>
+      <button id="favBtn" class="iconbtn star" aria-label="收藏">☆</button>
+    </div>
+
+    <div id="stage" class="stage">
+      <img id="vimg" alt="" draggable="false">
+    </div>
+
+    <div class="vfoot">
+      <div class="vrow">
+        <button id="prev" class="navbtn" aria-label="上一张">‹ 上一张</button>
+        <button id="flip" class="pill" aria-label="镜像翻转">镜像</button>
+        <button id="wake" class="pill" aria-label="屏幕常亮">常亮</button>
+        <button id="next" class="navbtn" aria-label="下一张">下一张 ›</button>
+      </div>
+      <div id="vcount" class="vcount"></div>
+      <div class="vhint">左右滑动切换 · 点画面隐藏 / 显示按钮</div>
+    </div>
+  </div>
+
+  <script src="data.js"></script>
+  <script src="app.js"></script>
+</body>
+</html>
